@@ -1,0 +1,1 @@
+## shc is opensource and made by [junglert](https://github.com/jungler) and [DoctorCr4nk](https://github.com/DoctorCr4nk)
